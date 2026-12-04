@@ -1,0 +1,320 @@
+[
+ {
+  "option": "a",
+  "page": "homepage",
+  "file": "templates/option-a/homepage.json",
+  "templateTitle": "Option A – Homepage (Case Studies First)",
+  "target": {
+   "post_type": "page",
+   "slug": "option-a",
+   "parent": null,
+   "title": "Option A – Lugenix Homepage",
+   "page_template": "elementor_header_footer"
+  },
+  "elements": 116,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 24,
+   "text-editor": 14,
+   "button": 12,
+   "image": 6,
+   "icon-box": 6,
+   "icon-list": 4,
+   "image-box": 5,
+   "shortcode": 1
+  },
+  "bytes": 69136
+ },
+ {
+  "option": "a",
+  "page": "service",
+  "file": "templates/option-a/service.json",
+  "templateTitle": "Option A – Service: Website Design & WordPress Development",
+  "target": {
+   "post_type": "page",
+   "slug": "website-design-wordpress-development",
+   "parent": "option-a",
+   "title": "Website Design & WordPress Development",
+   "page_template": "elementor_header_footer"
+  },
+  "previewPath": "/option-a/website-design-wordpress-development/",
+  "elements": 130,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 35,
+   "text-editor": 24,
+   "button": 5,
+   "image": 4,
+   "icon-box": 5,
+   "icon-list": 5,
+   "shortcode": 1,
+   "nested-accordion": 1
+  },
+  "bytes": 69956
+ },
+ {
+  "option": "a",
+  "page": "industry",
+  "file": "templates/option-a/industry.json",
+  "templateTitle": "Option A – Industry: Construction",
+  "target": {
+   "post_type": "page",
+   "slug": "construction",
+   "parent": "option-a",
+   "title": "Digital Marketing for Contractors & Construction Firms",
+   "page_template": "elementor_header_footer"
+  },
+  "previewPath": "/option-a/construction/",
+  "elements": 81,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 17,
+   "text-editor": 17,
+   "button": 4,
+   "image": 1,
+   "image-box": 4,
+   "icon-list": 4,
+   "shortcode": 1,
+   "nested-accordion": 1
+  },
+  "bytes": 42090
+ },
+ {
+  "option": "a",
+  "page": "blog",
+  "file": "templates/option-a/blog-post.json",
+  "templateTitle": "Option A – Blog post layout: IDX Websites and SEO",
+  "target": {
+   "post_type": "post",
+   "slug": "option-a-idx-websites-and-seo-what-real-estate-agents-need-to-know",
+   "title": "IDX Websites and SEO: What Real Estate Agents Need to Know",
+   "excerpt": "Learn how IDX websites affect real estate SEO, what agents should optimize, and how to build stronger organic visibility beyond property listings.",
+   "date": "2026-12-03 21:00:00",
+   "page_template": "default",
+   "thumbnail": "idx-featured"
+  },
+  "previewPath": "/option-a-idx-websites-and-seo-what-real-estate-agents-need-to-know/",
+  "elements": 91,
+  "h1InLayout": 0,
+  "widgets": {
+   "icon-list": 5,
+   "image": 2,
+   "heading": 37,
+   "divider": 1,
+   "text-editor": 35,
+   "button": 2
+  },
+  "bytes": 58550
+ },
+ {
+  "option": "b",
+  "page": "homepage",
+  "file": "templates/option-b/homepage.json",
+  "templateTitle": "Option B – Homepage (Website Review First)",
+  "target": {
+   "post_type": "page",
+   "slug": "option-b",
+   "parent": null,
+   "title": "Option B – Lugenix Homepage",
+   "page_template": "elementor_header_footer"
+  },
+  "elements": 106,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 19,
+   "text-editor": 8,
+   "button": 10,
+   "image": 3,
+   "icon-list": 4,
+   "shortcode": 1,
+   "icon-box": 15
+  },
+  "bytes": 62967
+ },
+ {
+  "option": "b",
+  "page": "service",
+  "file": "templates/option-b/service.json",
+  "templateTitle": "Option B – Service: Website Design & WordPress Development",
+  "target": {
+   "post_type": "page",
+   "slug": "website-design-wordpress-development",
+   "parent": "option-b",
+   "title": "Website Design & WordPress Development",
+   "page_template": "elementor_header_footer"
+  },
+  "previewPath": "/option-b/website-design-wordpress-development/",
+  "elements": 106,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 28,
+   "text-editor": 17,
+   "button": 3,
+   "image": 1,
+   "icon-list": 5,
+   "shortcode": 1,
+   "icon-box": 5,
+   "nested-accordion": 1
+  },
+  "bytes": 55302
+ },
+ {
+  "option": "b",
+  "page": "industry",
+  "file": "templates/option-b/industry.json",
+  "templateTitle": "Option B – Industry: Construction",
+  "target": {
+   "post_type": "page",
+   "slug": "construction",
+   "parent": "option-b",
+   "title": "Digital Marketing for Contractors & Construction Firms",
+   "page_template": "elementor_header_footer"
+  },
+  "previewPath": "/option-b/construction/",
+  "elements": 78,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 15,
+   "text-editor": 14,
+   "button": 3,
+   "image": 2,
+   "icon-list": 4,
+   "shortcode": 1,
+   "icon-box": 4,
+   "nested-accordion": 1
+  },
+  "bytes": 41946
+ },
+ {
+  "option": "b",
+  "page": "blog",
+  "file": "templates/option-b/blog-post.json",
+  "templateTitle": "Option B – Blog post layout: IDX Websites and SEO",
+  "target": {
+   "post_type": "post",
+   "slug": "option-b-idx-websites-and-seo-what-real-estate-agents-need-to-know",
+   "title": "IDX Websites and SEO: What Real Estate Agents Need to Know",
+   "excerpt": "Learn how IDX websites affect real estate SEO, what agents should optimize, and how to build stronger organic visibility beyond property listings.",
+   "date": "2026-12-03 21:00:00",
+   "page_template": "default",
+   "thumbnail": "idx-featured"
+  },
+  "previewPath": "/option-b-idx-websites-and-seo-what-real-estate-agents-need-to-know/",
+  "elements": 85,
+  "h1InLayout": 0,
+  "widgets": {
+   "icon-list": 3,
+   "image": 2,
+   "heading": 36,
+   "text-editor": 35,
+   "button": 2,
+   "divider": 1
+  },
+  "bytes": 51555
+ },
+ {
+  "option": "c",
+  "page": "homepage",
+  "file": "templates/option-c/homepage.json",
+  "templateTitle": "Option C – Homepage (Industry First)",
+  "target": {
+   "post_type": "page",
+   "slug": "option-c",
+   "parent": null,
+   "title": "Option C – Lugenix Homepage",
+   "page_template": "elementor_header_footer"
+  },
+  "elements": 107,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 30,
+   "text-editor": 15,
+   "button": 7,
+   "image": 6,
+   "icon-list": 4,
+   "shortcode": 1
+  },
+  "bytes": 52526
+ },
+ {
+  "option": "c",
+  "page": "service",
+  "file": "templates/option-c/service.json",
+  "templateTitle": "Option C – Service: Website Design & WordPress Development",
+  "target": {
+   "post_type": "page",
+   "slug": "website-design-wordpress-development",
+   "parent": "option-c",
+   "title": "Website Design & WordPress Development",
+   "page_template": "elementor_header_footer"
+  },
+  "previewPath": "/option-c/website-design-wordpress-development/",
+  "elements": 106,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 26,
+   "text-editor": 16,
+   "button": 2,
+   "image": 2,
+   "icon-box": 10,
+   "divider": 4,
+   "nested-accordion": 1,
+   "icon-list": 3,
+   "shortcode": 1
+  },
+  "bytes": 55054
+ },
+ {
+  "option": "c",
+  "page": "industry",
+  "file": "templates/option-c/industry.json",
+  "templateTitle": "Option C – Industry: Construction",
+  "target": {
+   "post_type": "page",
+   "slug": "construction",
+   "parent": "option-c",
+   "title": "Digital Marketing for Contractors & Construction Firms",
+   "page_template": "elementor_header_footer"
+  },
+  "previewPath": "/option-c/construction/",
+  "elements": 88,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 20,
+   "text-editor": 17,
+   "button": 2,
+   "icon-list": 5,
+   "image": 4,
+   "nested-accordion": 1,
+   "shortcode": 1
+  },
+  "bytes": 43767
+ },
+ {
+  "option": "c",
+  "page": "blog",
+  "file": "templates/option-c/blog-post.json",
+  "templateTitle": "Option C – Blog post layout: IDX Websites and SEO",
+  "target": {
+   "post_type": "post",
+   "slug": "option-c-idx-websites-and-seo-what-real-estate-agents-need-to-know",
+   "title": "IDX Websites and SEO: What Real Estate Agents Need to Know",
+   "excerpt": "Learn how IDX websites affect real estate SEO, what agents should optimize, and how to build stronger organic visibility beyond property listings.",
+   "date": "2026-12-03 21:00:00",
+   "page_template": "default",
+   "thumbnail": "idx-featured"
+  },
+  "previewPath": "/option-c-idx-websites-and-seo-what-real-estate-agents-need-to-know/",
+  "elements": 97,
+  "h1InLayout": 0,
+  "widgets": {
+   "icon-list": 6,
+   "image": 2,
+   "heading": 38,
+   "divider": 1,
+   "text-editor": 35,
+   "button": 2
+  },
+  "bytes": 60993
+ }
+]
