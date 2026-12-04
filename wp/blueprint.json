@@ -1,0 +1,13 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/wp-admin/",
+  "preferredVersions": { "php": "8.2", "wp": "latest" },
+  "login": true,
+  "steps": [
+    { "step": "setSiteOptions", "options": { "blogname": "Lugenix Mockups (LOCAL)", "blogdescription": "Local-only Elementor Free mockups. Not for production.", "blog_public": "0", "permalink_structure": "/%postname%/" } },
+    { "step": "installTheme", "themeData": { "resource": "wordpress.org/themes", "slug": "hello-elementor" }, "options": { "activate": true } },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "elementor" }, "options": { "activate": true } },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "fluentform" }, "options": { "activate": true } },
+    { "step": "setSiteOptions", "options": { "elementor_cpt_support": ["page", "post"], "elementor_onboarded": "1", "elementor_disable_color_schemes": "yes", "elementor_disable_typography_schemes": "yes", "elementor_tracker_notice": "1" } }
+  ]
+}

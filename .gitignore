@@ -1,0 +1,37 @@
+# ---- Local WordPress runtime (WordPress core, plugins, SQLite DB, uploads, bridge token) ----
+wp/runtime/
+*.sqlite
+*.sqlite-*
+*.ht.sqlite*
+lgx-token.txt
+
+# ---- Secrets / local config ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+wp-config.php
+auth.json
+.claude/settings.local.json
+
+# ---- Dumps, backups, exports of data ----
+*.sql
+*.sql.gz
+*.wpress
+*.bak
+backups/
+form-entries/
+*.entries.csv
+
+# ---- Third-party media fetched at setup time (permission for public repo not established) ----
+assets/media/
+
+# ---- Caches / tooling ----
+node_modules/
+.cache/
+.playwright/
+.DS_Store
+Thumbs.db
+*.log
+tmp/
