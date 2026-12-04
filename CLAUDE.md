@@ -32,7 +32,7 @@ bash tools/wp/start.sh                    # start (first run installs) -> http:/
 node tools/wp/run.mjs info                # fingerprint: confirm siteurl is 127.0.0.1 before writing
 node tools/wp/run.mjs <script> '<json>'   # run tools/wp/php/<script>.php through the local bridge
 node tools/build/build-all.mjs            # generate layouts -> templates/option-*/*.json (see README)
-node tools/wp/run.mjs import-all          # import all 12 templates via Elementor's importer + create previews
+node tools/wp/restore.mjs                 # kit globals, test form, import all 12 via Elementor's importer, previews, nav
 ```
 Stopping: Ctrl+C in the server terminal. If port 9400 stays busy on Windows,
 find the PID with `Get-NetTCPConnection -LocalPort 9400` and stop that node.exe.

@@ -56,7 +56,7 @@ With the server running, in a second terminal:
 
 ```bash
 node tools/wp/run.mjs info          # must print "siteurl": "http://127.0.0.1:9400"
-node tools/wp/run.mjs restore       # global kit styles, media, test form, import 12 templates, create previews
+node tools/wp/restore.mjs           # global kit styles, media, test form, import 12 templates, create previews
 ```
 
 `restore` is idempotent. It (1) applies the Elementor kit global colours and

@@ -1,5 +1,6 @@
 // Screenshot helper. Usage: node shot.mjs <url> <width> <out.png> [full|viewport] [navigator]
 import { chromium } from 'playwright-core';
+import { settle } from './settle.mjs';
 const [url, width, out, mode = 'full', extra] = process.argv.slice(2);
 const browser = await chromium.launch({ channel: 'msedge', headless: true });
 const w = Number(width);
@@ -12,8 +13,8 @@ if (url.includes('action=elementor')) {
   if (extra === 'navigator') { await page.evaluate(() => $e.run('navigator/open')); await page.waitForTimeout(1500); await page.evaluate(() => $e.run('navigator/expand-all') ); await page.waitForTimeout(1000); }
 } else {
   // trigger lazy images / entrance animations
-  await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); } scrollTo(0, 0); });
-  await page.waitForTimeout(800);
+  const broken = await settle(page);
+  if (broken.length) console.error('BROKEN IMAGES', broken);
 }
 await page.screenshot({ path: out, fullPage: mode === 'full', type: out.endsWith('.jpg') ? 'jpeg' : 'png', ...(out.endsWith('.jpg') ? { quality: 72 } : {}) });
 await browser.close();
