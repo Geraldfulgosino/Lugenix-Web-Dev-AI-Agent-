@@ -36,7 +36,8 @@ project context, commands, paths and the current environment. Then read
 ### 3. Native Elementor Free only
 - Layouts use Elementor **Containers** and Free widgets: Heading, Text Editor,
   Image, Button, Icon, Icon List, Icon Box, Image Box, Divider, Spacer,
-  Accordion/Toggle, Shortcode. Verify a widget exists in the installed
+  Accordion (the nested Accordion in 4.x; the classic Accordion/Toggle are
+  hidden), Menu Anchor, Shortcode. Verify a widget exists in the installed
   Free version before relying on it.
 - **Zero HTML widgets.** No iframes, no raw-HTML layouts, no page-sized
   shortcodes. Shortcode widget is allowed only for narrow integrations (the
@@ -52,6 +53,18 @@ project context, commands, paths and the current environment. Then read
 - Exactly one H1 per page (theme title or Elementor heading, never both).
   Blog layouts must not duplicate the theme's title, author, date or
   featured image.
+- Lessons verified in this project (Elementor 4.4.2 Free):
+  - Icons: Elementor Free ships **Font Awesome 5.15**. FA6 names (e.g.
+    `fa-magnifying-glass`, `fa-house`) render blank. Check every icon name
+    against `elementor/assets/lib/font-awesome/json/solid.json`.
+  - Outline buttons need an explicit transparent background, otherwise the
+    kit's theme-style button colour fills them.
+  - The importer does not carry image alt text; apply it from
+    `assets/manifest.csv` (restore does this).
+  - QA captures must load lazy images and wait for decode
+    (`tools/qa/settle.mjs`) before judging "missing" images.
+  - Local Playground on Windows needs CSS Print Method = Internal Embedding
+    (deleted CSS files are not re-created in the mounted uploads folder).
 
 ### 4. Lead-form isolation
 - Mockup forms must never reach production email, n8n, webhooks, CRMs or
@@ -60,6 +73,10 @@ project context, commands, paths and the current environment. Then read
   storing entries locally only.
 - `[lugenix_contact_form]` and "Fluent Form ID 7" are environment-specific;
   document the exact shortcode and dependency verified in each environment.
+  Verified 2026-12-04 from public HTML: the live pages render Fluent Form 7
+  (plus WPForms 335). The shortcode used to place it is not visible from
+  outside. Locally the shortcode maps to the isolated test form via
+  `tools/wp/mu-plugins/lgx-local-form-shim.php` (never deploy it).
 - Never send test data to live destinations. No production GA4/GTM in
   previews. Keep personal data out of analytics.
 - Do not promise a free review, guaranteed results or response times unless

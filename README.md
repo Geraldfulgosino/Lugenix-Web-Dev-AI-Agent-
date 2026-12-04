@@ -64,7 +64,36 @@ fonts, (2) downloads the referenced Lugenix images from the live site into the
 local media library (see *Assets* below), (3) creates the isolated Fluent Forms
 test form, (4) imports every `templates/option-*/*.json` through Elementor's
 own template importer, and (5) creates the preview pages/post from the
-imported templates. Preview URLs are listed in `docs/project-status.md`.
+imported templates, applies image alt text from `assets/manifest.csv` and
+builds the mockup header/footer menus. Preview URLs are written to
+`docs/preview-urls.json` and listed in `docs/project-status.md`.
+Options: `--only=a,b` and `--pages=homepage,service,industry,blog`.
+
+The 12 JSON files are committed, so rebuilding is optional. To regenerate
+them after editing the builders in `tools/build/`:
+
+```bash
+node tools/build/build-all.mjs      # validates: Free widgets only, 0 HTML widgets, one H1 per page
+```
+
+Expect each local page to take 10–30 s to load: Playground runs PHP as
+WebAssembly and bootstraps Elementor on every request. This is the local
+environment, not the templates.
+
+### QA tooling (optional)
+
+The QA scripts use `playwright-core` with the locally installed **Microsoft
+Edge** (no browser download):
+
+```bash
+cd tools/qa && npm install && cd ../..
+node tools/qa/verify-editor.mjs 28 41 45   # open posts in the Elementor editor + front end
+node tools/qa/previews.mjs                 # 1440/1080/768/390/375 checks + previews/ screenshots
+node tools/qa/roundtrip.mjs <outDir>       # admin UI export -> compare -> re-import (resumable)
+node tools/qa/form-test.mjs http://127.0.0.1:9400/option-b/ <shotPrefix>
+```
+
+Results of the last run are in `docs/qa-report.md`.
 
 ## 4. Use the templates on another WordPress site
 

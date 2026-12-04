@@ -23,6 +23,8 @@ Last updated: 2026-12-04. Every claim below names the evidence behind it.
 7. Outline buttons rendered green: the kit's theme-style button background applied. Outline buttons now set an explicit transparent background.
 8. Elementor's importer does not carry image alt text. `restore.mjs` applies alt text from `assets/manifest.csv` (matched by Elementor's `_elementor_source_image_hash`).
 9. QA captures: images below the fold are native-lazy; `tools/qa/settle.mjs` forces eager load and fails loudly on any image that does not decode.
+10. Local server slows to 10–30 s per page (PHP-WASM bootstrap; static files ~20 ms, DB ~3 ms). QA timeouts raised to 240 s; restart with `bash tools/wp/start.sh` if it stops responding.
+11. Session interrupted during the export round trip (2026-12-04). Recovered: no process left running; Option A homepage had completed. `roundtrip.mjs` made resumable (per-template `report.jsonl`, reuse of downloaded exports) and finished all 12. Stale scratch items from the interrupted runs (1 page, 5 template copies) moved to the WordPress Trash.
 
 ## Milestones (GitHub)
 
@@ -30,30 +32,39 @@ Last updated: 2026-12-04. Every claim below names the evidence behind it.
 |---|---|---|---|
 | 1 | Agent, CLAUDE.md, README, .gitignore, Playground tooling | d561a30 | ✅ `git ls-remote` |
 | 2 | Brand audit + content map + media manifest | 3614b03 | ✅ `git ls-remote` |
-| 3 | Local WP + representative export/import test, restore + QA tooling | see git log | see git log |
-| 4 | Option A | – | – |
-| 5 | Option B | – | – |
-| 6 | Option C | – | – |
-| 7 | QA, screenshots, import guide, handoff | – | – |
+| 3 | Local WP + representative export/import test, restore + QA tooling | 83ab26c | ✅ `git ls-remote` |
+| 4 | Option A + builders | 9f8a904 | ✅ `git ls-remote` |
+| 5 | Option B | 7f970cd | ✅ `git ls-remote` |
+| 6 | Option C | c20cf3a | ✅ `git ls-remote` |
+| 7 | QA report + evidence, form evidence, import guide, copy notes, QA tooling | this commit (see `git log`) | verified after push |
 
 ## Layout matrix
 
 States: planned → built locally → export created → import verified · blocked.
 
-| Option | Page | State | Preview | JSON | QA |
+| Option | Page | State | Local preview (http://127.0.0.1:9400…) | JSON | QA |
 |---|---|---|---|---|---|
-| A | Homepage | planned | – | templates/option-a/homepage.json | – |
-| A | Service | planned | – | templates/option-a/service.json | – |
-| A | Construction | planned | – | templates/option-a/industry.json | – |
-| A | Blog post | planned | – | templates/option-a/blog-post.json | – |
-| B | Homepage | planned | – | templates/option-b/homepage.json | – |
-| B | Service | planned | – | templates/option-b/service.json | – |
-| B | Construction | planned | – | templates/option-b/industry.json | – |
-| B | Blog post | planned | – | templates/option-b/blog-post.json | – |
-| C | Homepage | planned | – | templates/option-c/homepage.json | – |
-| C | Service | planned | – | templates/option-c/service.json | – |
-| C | Construction | planned | – | templates/option-c/industry.json | – |
-| C | Blog post | planned | – | templates/option-c/blog-post.json | – |
+| A | Homepage | **import verified** (preview #28; UI export re-imported as #196) | /option-a/ | templates/option-a/homepage.json | ✅ editor, round trip, 5 widths |
+| A | Service | **import verified** (preview #50; UI export re-imported as #201) | /option-a/website-design-wordpress-development/ | templates/option-a/service.json | ✅ editor, round trip, 5 widths |
+| A | Construction | **import verified** (preview #58; UI export re-imported as #207) | /option-a/construction/ | templates/option-a/industry.json | ✅ editor, round trip, 5 widths |
+| A | Blog post (Post) | **import verified** (preview #63; UI export re-imported as #232) | /option-a-idx-websites-and-seo-what-real-estate-agents-need-to-know/ | templates/option-a/blog-post.json | ✅ editor, round trip, 5 widths |
+| B | Homepage | **import verified** (preview #41; UI export re-imported as #236) | /option-b/ | templates/option-b/homepage.json | ✅ editor, round trip, 5 widths |
+| B | Service | **import verified** (preview #67; UI export re-imported as #240) | /option-b/website-design-wordpress-development/ | templates/option-b/service.json | ✅ editor, round trip, 5 widths |
+| B | Construction | **import verified** (preview #71; UI export re-imported as #244) | /option-b/construction/ | templates/option-b/industry.json | ✅ editor, round trip, 5 widths |
+| B | Blog post (Post) | **import verified** (preview #75; UI export re-imported as #248) | /option-b-idx-websites-and-seo-what-real-estate-agents-need-to-know/ | templates/option-b/blog-post.json | ✅ editor, round trip, 5 widths |
+| C | Homepage | **import verified** (preview #45; UI export re-imported as #252) | /option-c/ | templates/option-c/homepage.json | ✅ editor, round trip, 5 widths |
+| C | Service | **import verified** (preview #79; UI export re-imported as #256) | /option-c/website-design-wordpress-development/ | templates/option-c/service.json | ✅ editor, round trip, 5 widths |
+| C | Construction | **import verified** (preview #83; UI export re-imported as #260) | /option-c/construction/ | templates/option-c/industry.json | ✅ editor, round trip, 5 widths |
+| C | Blog post (Post) | **import verified** (preview #87; UI export re-imported as #264) | /option-c-idx-websites-and-seo-what-real-estate-agents-need-to-know/ | templates/option-c/blog-post.json | ✅ editor, round trip, 5 widths |
+
+Details and evidence: `docs/qa-report.md`, `docs/qa/*.json*`, `previews/`.
+
+### Pending (needs the project owner)
+- Business sign-off on the PROPOSED Website Review offer and copy (`docs/copy-notes.md`).
+- Real, client-approved projects to replace the DESIGN PLACEHOLDER cards.
+- Production form: confirm which shortcode places Fluent Form 7 and its notification/CRM routing.
+- Image redistribution permission for the public repo (Pexels stock assumed; see `assets/manifest.csv`).
+- Choice of option to take forward; nothing is deployed and nothing is merged.
 
 ## Note on the GitHub default branch
 The repository was empty, so the first push of `feature/lugenix-elementor-mockups` made it the repo's default branch (GitHub does this automatically). No `main` branch was created; nothing has been merged anywhere.

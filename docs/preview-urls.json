@@ -1,0 +1,107 @@
+[
+ {
+  "option": "a",
+  "page": "homepage",
+  "template_id": 124,
+  "post_id": 28,
+  "url": "http://127.0.0.1:9400/option-a/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=28&action=elementor"
+ },
+ {
+  "option": "a",
+  "page": "service",
+  "template_id": 136,
+  "post_id": 50,
+  "url": "http://127.0.0.1:9400/option-a/website-design-wordpress-development/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=50&action=elementor",
+  "path": "/option-a/website-design-wordpress-development/"
+ },
+ {
+  "option": "a",
+  "page": "industry",
+  "template_id": 140,
+  "post_id": 58,
+  "url": "http://127.0.0.1:9400/option-a/construction/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=58&action=elementor",
+  "path": "/option-a/construction/"
+ },
+ {
+  "option": "a",
+  "page": "blog",
+  "template_id": 144,
+  "post_id": 63,
+  "url": "http://127.0.0.1:9400/option-a-idx-websites-and-seo-what-real-estate-agents-need-to-know/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=63&action=elementor",
+  "path": "/option-a-idx-websites-and-seo-what-real-estate-agents-need-to-know/"
+ },
+ {
+  "option": "b",
+  "page": "homepage",
+  "template_id": 128,
+  "post_id": 41,
+  "url": "http://127.0.0.1:9400/option-b/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=41&action=elementor"
+ },
+ {
+  "option": "b",
+  "page": "service",
+  "template_id": 148,
+  "post_id": 67,
+  "url": "http://127.0.0.1:9400/option-b/website-design-wordpress-development/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=67&action=elementor",
+  "path": "/option-b/website-design-wordpress-development/"
+ },
+ {
+  "option": "b",
+  "page": "industry",
+  "template_id": 152,
+  "post_id": 71,
+  "url": "http://127.0.0.1:9400/option-b/construction/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=71&action=elementor",
+  "path": "/option-b/construction/"
+ },
+ {
+  "option": "b",
+  "page": "blog",
+  "template_id": 156,
+  "post_id": 75,
+  "url": "http://127.0.0.1:9400/option-b-idx-websites-and-seo-what-real-estate-agents-need-to-know/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=75&action=elementor",
+  "path": "/option-b-idx-websites-and-seo-what-real-estate-agents-need-to-know/"
+ },
+ {
+  "option": "c",
+  "page": "homepage",
+  "template_id": 132,
+  "post_id": 45,
+  "url": "http://127.0.0.1:9400/option-c/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=45&action=elementor"
+ },
+ {
+  "option": "c",
+  "page": "service",
+  "template_id": 160,
+  "post_id": 79,
+  "url": "http://127.0.0.1:9400/option-c/website-design-wordpress-development/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=79&action=elementor",
+  "path": "/option-c/website-design-wordpress-development/"
+ },
+ {
+  "option": "c",
+  "page": "industry",
+  "template_id": 164,
+  "post_id": 83,
+  "url": "http://127.0.0.1:9400/option-c/construction/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=83&action=elementor",
+  "path": "/option-c/construction/"
+ },
+ {
+  "option": "c",
+  "page": "blog",
+  "template_id": 168,
+  "post_id": 87,
+  "url": "http://127.0.0.1:9400/option-c-idx-websites-and-seo-what-real-estate-agents-need-to-know/",
+  "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=87&action=elementor",
+  "path": "/option-c-idx-websites-and-seo-what-real-estate-agents-need-to-know/"
+ }
+]

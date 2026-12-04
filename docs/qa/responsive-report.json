@@ -1,0 +1,758 @@
+[
+ {
+  "option": "a",
+  "page": "homepage",
+  "url": "http://127.0.0.1:9400/option-a/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 11792,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 11595,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8327,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6825,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6266,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "a",
+  "page": "service",
+  "url": "http://127.0.0.1:9400/option-a/website-design-wordpress-development/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 10654,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 10518,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8163,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6954,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6528,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "a",
+  "page": "industry",
+  "url": "http://127.0.0.1:9400/option-a/construction/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8294,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8258,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 5908,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 5526,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 5261,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "a",
+  "page": "blog",
+  "url": "http://127.0.0.1:9400/option-a-idx-websites-and-seo-what-real-estate-agents-need-to-know/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 25991,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 25450,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 23397,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 24374,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 24277,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "b",
+  "page": "homepage",
+  "url": "http://127.0.0.1:9400/option-b/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 9974,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 9811,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6849,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6297,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 5963,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "b",
+  "page": "service",
+  "url": "http://127.0.0.1:9400/option-b/website-design-wordpress-development/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8594,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8464,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6317,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 5910,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 5615,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "b",
+  "page": "industry",
+  "url": "http://127.0.0.1:9400/option-b/construction/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 7300,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 7173,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 5293,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 5126,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 4910,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "b",
+  "page": "blog",
+  "url": "http://127.0.0.1:9400/option-b-idx-websites-and-seo-what-real-estate-agents-need-to-know/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 24857,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 24399,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 22785,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 23904,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 23807,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "c",
+  "page": "homepage",
+  "url": "http://127.0.0.1:9400/option-c/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8443,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8343,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6450,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6475,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6269,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "c",
+  "page": "service",
+  "url": "http://127.0.0.1:9400/option-c/website-design-wordpress-development/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8563,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8461,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6212,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 5826,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 5574,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "c",
+  "page": "industry",
+  "url": "http://127.0.0.1:9400/option-c/construction/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 8138,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 7982,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6274,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6287,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 6076,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ },
+ {
+  "option": "c",
+  "page": "blog",
+  "url": "http://127.0.0.1:9400/option-c-idx-websites-and-seo-what-real-estate-agents-need-to-know/",
+  "widths": {
+   "375": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 26285,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "390": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 25772,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "768": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [
+     "display-name"
+    ],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 23644,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1080": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 24548,
+    "brokenImages": [],
+    "jsErrors": []
+   },
+   "1440": {
+    "status": 200,
+    "overflowX": false,
+    "wide": [],
+    "h1": 1,
+    "robots": "noindex, nofollow",
+    "height": 24451,
+    "brokenImages": [],
+    "jsErrors": []
+   }
+  }
+ }
+]

@@ -54,5 +54,13 @@ for (const e of index) {
 const manifest = readFileSync(path.join(root, 'assets/manifest.csv'), 'utf8').trim().split(/\r?\n/).slice(1).map((l) => { const c = l.split(','); return { key: c[0], url: c[1], alt: c[4] === '(decorative)' ? '' : c[4] }; });
 console.log('[lgx] alt text applied:', run('set-alts', { media: manifest }).updated.length, 'attachments');
 if (!only && !pagesOnly) console.log('[lgx] navigation:', JSON.stringify(run('setup-nav', { pages: results })));
-writeFileSync(path.join(root, 'docs/preview-urls.json'), JSON.stringify(results, null, 1));
+// Merge with earlier runs so partial restores (--only/--pages) keep the other rows.
+const urlsFile = path.join(root, 'docs/preview-urls.json');
+let previous = [];
+try { previous = JSON.parse(readFileSync(urlsFile, 'utf8')); } catch { /* first run */ }
+const key = (r) => r.option + '/' + r.page;
+const merged = new Map(previous.map((r) => [key(r), r]));
+for (const r of results) merged.set(key(r), r);
+const order = ['homepage', 'service', 'industry', 'blog'];
+writeFileSync(urlsFile, JSON.stringify([...merged.values()].sort((a, b) => a.option.localeCompare(b.option) || order.indexOf(a.page) - order.indexOf(b.page)), null, 1));
 console.log('[lgx] wrote docs/preview-urls.json');
