@@ -15,7 +15,7 @@ for (let i = 0; i < 5; i++) {
   res = await fetch(`${base}/wp-json/lgx/v1/run`, {
     method: 'POST', redirect: 'manual',
     headers: { 'content-type': 'application/json', 'x-lgx-token': token, cookie },
-    body: JSON.stringify({ script, args: JSON.parse(rawArgs) }),
+    body: JSON.stringify({ script, args: JSON.parse(rawArgs.startsWith('@') ? readFileSync(rawArgs.slice(1), 'utf8') : rawArgs) }),
   });
   const set = res.headers.getSetCookie?.() || [];
   if (set.length) cookie = [cookie, ...set.map(c => c.split(';')[0])].filter(Boolean).join('; ');
