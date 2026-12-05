@@ -23,4 +23,5 @@ exec npx -y "$CLI" server --port="$PORT" --php=8.2 --login \
   --wordpress-install-mode="$MODE" "${BLUEPRINT[@]}" \
   --mount-dir-before-install "$ROOT_HOST/wp/runtime" /wordpress \
   --mount-dir "$ROOT_HOST/tools/wp/mu-plugins" /wordpress/wp-content/mu-plugins \
-  --mount-dir "$ROOT_HOST/tools/wp/php" /wordpress/wp-content/lgx-tools
+  --mount-dir "$ROOT_HOST/tools/wp/php" /wordpress/wp-content/lgx-tools \
+  --mount-dir "$ROOT_HOST/wp-plugins/lgx-homepage-v2" /wordpress/wp-content/plugins/lgx-homepage-v2

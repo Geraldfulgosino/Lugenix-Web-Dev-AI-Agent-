@@ -67,7 +67,8 @@ function media(els, out = []) {
   return out;
 }
 
-const index = JSON.parse(readFileSync(path.join(root, 'templates/index.json'), 'utf8'));
+// Original 12 layouts plus the homepage-v2 concepts (templates/index-v2.json), when present.
+const index = ['templates/index.json', 'templates/index-v2.json'].filter((f) => existsSync(path.join(root, f))).flatMap((f) => JSON.parse(readFileSync(path.join(root, f), 'utf8')));
 const previews = JSON.parse(readFileSync(path.join(root, 'docs/preview-urls.json'), 'utf8'));
 const onlyArg = process.argv.find((a) => a.startsWith('--only='));
 const only = onlyArg ? onlyArg.slice(7).split(',') : null;
@@ -94,7 +95,7 @@ for (const p of previews) {
   added = new Set();
   const differences = diff(norm(repo.content), norm(exported.content));
   const repoMedia = media(repo.content), expMedia = media(exported.content);
-  const remapped = repoMedia.filter((u, i) => u !== expMedia[i] && /lugenixdigitalservices.com/.test(u) && /127.0.0.1:9400/.test(expMedia[i] ?? '')).length;
+  const remapped = repoMedia.filter((u, i) => u !== expMedia[i] && /lugenixdigitalservices.com|raw.githubusercontent.com/.test(u) && /127.0.0.1:9400/.test(expMedia[i] ?? '')).length;
   const imported = run('import-template', { fileName: path.basename(file), fileData: readFileSync(file).toString('base64') });
   // Blog layouts are re-imported as WordPress Posts (the deliverable type); the rest as Pages.
   const isPost = entry.target.post_type === 'post';

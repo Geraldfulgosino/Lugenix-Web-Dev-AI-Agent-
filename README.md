@@ -80,6 +80,30 @@ Expect each local page to take 10–30 s to load: Playground runs PHP as
 WebAssembly and bootstraps Elementor on every request. This is the local
 environment, not the templates.
 
+### Homepage v2 concepts (three new homepages)
+
+| Concept | Local preview | Compare with the original | JSON export |
+|---|---|---|---|
+| A v2 · Proof First | http://127.0.0.1:9400/option-a-v2/ | http://127.0.0.1:9400/option-a/ | `templates/option-a-v2/homepage.json` |
+| B v2 · Review First | http://127.0.0.1:9400/option-b-v2/ | http://127.0.0.1:9400/option-b/ | `templates/option-b-v2/homepage.json` |
+| C v2 · Story First | http://127.0.0.1:9400/option-c-v2/ | http://127.0.0.1:9400/option-c/ | `templates/option-c-v2/homepage.json` |
+
+Restore them on another computer (server running, after the original restore
+or on its own):
+
+```bash
+bash tools/wp/start.sh            # also mounts wp-plugins/lgx-homepage-v2 (shared header + motion)
+node tools/wp/restore-v2.mjs      # activates the plugin, v2 globals, white logo, concept images, imports the 3 pages
+```
+
+The shared header, mobile menu, reveal motion and form-contrast fix are a
+small plugin (`wp-plugins/lgx-homepage-v2/`), not part of the JSON; it
+activates only on pages that contain the class `lgx-v2-page`, so the
+original 12 keep their headers. Dependencies for another WordPress site:
+`docs/import-guide.md` §7. Design evidence: `docs/homepage-v2-design.md`.
+Screenshots: `previews/option-{a,b,c}-v2/`. Rebuild the JSON:
+`node tools/build/v2.mjs`.
+
 ### QA tooling (optional)
 
 The QA scripts use `playwright-core` with the locally installed **Microsoft
@@ -91,6 +115,8 @@ node tools/qa/verify-editor.mjs 28 41 45   # open posts in the Elementor editor 
 node tools/qa/previews.mjs                 # 1440/1080/768/390/375 checks + previews/ screenshots
 node tools/qa/roundtrip.mjs <outDir>       # admin UI export -> compare -> re-import (resumable)
 node tools/qa/form-test.mjs http://127.0.0.1:9400/option-b/ <shotPrefix>
+node tools/qa/v2-qa.mjs <out.json> --shots      # v2: 5 widths + full-page screenshots
+node tools/qa/v2-behaviour.mjs <out.json> --shots # v2: header (mouse/keyboard/touch), anchors, motion, no-JS
 ```
 
 Results of the last run are in `docs/qa-report.md`.
@@ -129,6 +155,9 @@ This repository is **public**. Logos and photos are referenced in
 rather than committed (`assets/media/` is gitignored). Most site photos are
 Pexels stock (by filename); public redistribution permission has not been
 confirmed. Screenshots in `previews/` show the mockups as rendered locally.
+Exception: `assets/v2/` holds nine screenshots of this project's own mockups
+("Lugenix Concept" imagery for the v2 homepages). They are committed so the v2
+templates can import them, and they show the same stock photos as `previews/`.
 
 ## 8. What is in the repo
 
@@ -139,7 +168,11 @@ wp/blueprint.json                  Playground install recipe (no secrets)
 tools/wp/                          start script, local bridge, PHP tasks
 tools/build/                       Elementor JSON builders (page specs -> templates)
 templates/option-{a,b,c}/*.json    12 Elementor saved-template exports
+templates/option-{a,b,c}-v2/       3 homepage-v2 exports (index: templates/index-v2.json)
+wp-plugins/lgx-homepage-v2/        v2 shared header + motion plugin (scoped to v2 pages)
+assets/v2/                         original "Lugenix Concept" screenshots used by v2
 previews/option-{a,b,c}/           desktop + mobile screenshots
+previews/option-{a,b,c}-v2/        v2 full-page, dropdown-open and menu-open screenshots
 docs/                              brand audit, content map, status, import guide, QA
 assets/manifest.csv                media sources, placement, alt text, permission
 ```

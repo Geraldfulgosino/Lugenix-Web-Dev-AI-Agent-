@@ -1,0 +1,207 @@
+/* Lugenix homepage v2 – shared header, mobile menu, reveal motion, form contrast.
+   Loaded only on pages whose Elementor content carries the class "lgx-v2-page".
+   Brand values: #000000, #FFFFFF, #00BF63, #F8F7F0 verified on the live site;
+   #007A42, #E6F8EF, #4A4A4A, #DEDBD0 are the project's PROPOSED kit colours. */
+.lgx2 {
+	--lgx2-black: #000000;
+	--lgx2-white: #FFFFFF;
+	--lgx2-green: #00BF63;
+	--lgx2-green-dk: #007A42;
+	--lgx2-cream: #F8F7F0;
+	--lgx2-mint: #E6F8EF;
+	--lgx2-muted: #4A4A4A;
+	--lgx2-line: #DEDBD0;
+	--lgx2-max: 1280px;
+	--lgx2-gutter: 56px;
+	--lgx2-bar-h: 84px;
+	--lgx2-adminbar: var(--wp-admin--admin-bar--height, 0px);
+	/* Reveal motion (PROPOSED values per concept, overridden below). */
+	--lgx2-rv-y: 14px;
+	--lgx2-rv-dur: 350ms;
+	--lgx2-rv-step: 90ms;
+}
+.lgx2-b { --lgx2-rv-y: 10px; --lgx2-rv-dur: 300ms; --lgx2-rv-step: 70ms; }
+.lgx2-c { --lgx2-rv-y: 20px; --lgx2-rv-dur: 460ms; --lgx2-rv-step: 120ms; }
+@media (max-width: 1023px) { .lgx2 { --lgx2-gutter: 32px; --lgx2-bar-h: 72px; } }
+@media (max-width: 767px) { .lgx2 { --lgx2-gutter: 20px; --lgx2-bar-h: 68px; } }
+
+/* In-page anchors land below the sticky header. */
+html:has(body.lgx2) { scroll-padding-top: calc(var(--lgx2-bar-h) + var(--lgx2-adminbar) + 16px); }
+@media (prefers-reduced-motion: no-preference) { html:has(body.lgx2) { scroll-behavior: smooth; } }
+/* Elementor re-aligns anchor targets with scrollIntoView(), which honours the target's scroll-margin. */
+.lgx2 [id] { scroll-margin-top: calc(var(--lgx2-bar-h) + var(--lgx2-adminbar) + 16px); }
+#lgx2-main:focus { outline: none; }
+.lgx2 [tabindex="-1"]:focus:not(:focus-visible) { outline: none; }
+
+/* ---------------------------------------------------------------- skip link */
+.lgx2-skip {
+	position: absolute; left: 12px; top: -100px; z-index: 10001;
+	background: var(--lgx2-white); color: var(--lgx2-black); padding: 12px 18px; border-radius: 30px;
+	font: 600 16px/1.2 "Instrument Sans", sans-serif; text-decoration: none;
+}
+.lgx2-skip:focus { top: calc(var(--lgx2-adminbar) + 12px); outline: 3px solid var(--lgx2-green); outline-offset: 2px; }
+
+/* ---------------------------------------------------------------- header bar */
+.lgx2-header {
+	position: sticky; top: var(--lgx2-adminbar); z-index: 1000;
+	background: var(--lgx2-black); color: var(--lgx2-white);
+	font-family: "Instrument Sans", sans-serif;
+	transition: background-color 180ms ease, color 180ms ease;
+}
+@media (max-width: 600px) { .lgx2-header { top: 0; } }
+.lgx2-bar {
+	box-sizing: border-box; max-width: calc(var(--lgx2-max) + 2 * var(--lgx2-gutter)); margin: 0 auto;
+	padding: 0 var(--lgx2-gutter); min-height: var(--lgx2-bar-h);
+	display: flex; align-items: center; gap: 24px;
+}
+.lgx2-brand { display: block; flex: 0 0 auto; line-height: 0; border-radius: 4px; }
+.lgx2-logo { display: block; width: 188px; height: auto; }
+.lgx2-logo-text { font-weight: 700; font-size: 18px; line-height: 1.2; color: inherit; width: auto; }
+.lgx2-logo--on-light { display: none; }
+.lgx2-header.is-open .lgx2-logo--on-dark { display: none; }
+.lgx2-header.is-open .lgx2-logo--on-light { display: block; }
+.lgx2-header.is-open { background: var(--lgx2-white); color: var(--lgx2-black); box-shadow: 0 1px 0 var(--lgx2-line); }
+
+.lgx2-nav { display: flex; align-items: center; gap: 28px; margin-left: auto; }
+.lgx2-menu { display: flex; align-items: center; gap: 4px; list-style: none; margin: 0; padding: 0; }
+.lgx2-item { margin: 0; }
+.lgx2-header .lgx2-link, .lgx2-header .lgx2-trigger {
+	display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px;
+	font: 500 16px/1 "Instrument Sans", sans-serif; letter-spacing: 0; color: inherit;
+	background: none; border: 0; border-radius: 30px; cursor: pointer; text-decoration: none;
+}
+.lgx2-header .lgx2-trigger:hover, .lgx2-header .lgx2-link:hover { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; text-decoration-color: var(--lgx2-green); background: none; color: inherit; }
+.lgx2-header .lgx2-trigger[aria-expanded="true"] { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; text-decoration-color: var(--lgx2-green-dk); }
+.lgx2-chev { transition: transform 180ms ease; }
+.lgx2-trigger[aria-expanded="true"] .lgx2-chev { transform: rotate(180deg); }
+.lgx2-header .lgx2-cta {
+	display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 30px;
+	background: var(--lgx2-green); color: var(--lgx2-black); font: 600 16px/1.1 "Instrument Sans", sans-serif;
+	text-decoration: none; white-space: nowrap; transition: background-color 150ms ease, color 150ms ease;
+}
+.lgx2-header .lgx2-cta:hover { background: var(--lgx2-white); color: var(--lgx2-black); }
+.lgx2-header.is-open .lgx2-cta:hover { background: var(--lgx2-black); color: var(--lgx2-white); }
+
+/* Focus: always visible, green on dark, dark green on light. */
+.lgx2-header a:focus-visible, .lgx2-header button:focus-visible { outline: 3px solid var(--lgx2-green); outline-offset: 3px; }
+.lgx2-header.is-open a:focus-visible, .lgx2-header.is-open button:focus-visible,
+.lgx2-panel a:focus-visible { outline-color: var(--lgx2-green-dk); }
+.lgx2-cta:focus-visible { outline-color: var(--lgx2-white) !important; }
+.lgx2-header.is-open .lgx2-cta:focus-visible { outline-color: var(--lgx2-black) !important; }
+
+.lgx2-header .lgx2-toggle { display: none; }
+
+/* ---------------------------------------------------------------- services panel (desktop) */
+.lgx2-panel { color: var(--lgx2-black); }
+.lgx2-panel-label { margin: 0 0 14px; font: 600 13px/1.3 "Instrument Sans", sans-serif; letter-spacing: 1.2px; text-transform: uppercase; color: var(--lgx2-muted); }
+.lgx2-panel ul { list-style: none; margin: 0; padding: 0; }
+.lgx2-header .lgx2-panel a { color: var(--lgx2-black); text-decoration: none; }
+.lgx2-arrow { flex: 0 0 auto; color: var(--lgx2-green-dk); transition: transform 150ms ease; }
+.lgx2-service-list { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 32px; }
+.lgx2-service { display: block; padding: 14px 16px; margin: 0 -16px; border-radius: 12px; }
+.lgx2-service-name { display: flex; align-items: center; gap: 10px; font: 600 17px/1.3 "Instrument Sans", sans-serif; }
+.lgx2-service-desc { display: block; margin-top: 4px; font: 400 15px/1.45 "Instrument Sans", sans-serif; color: var(--lgx2-muted); }
+.lgx2-service:hover { background: var(--lgx2-cream); }
+.lgx2-service:hover .lgx2-arrow, .lgx2-industries a:hover .lgx2-arrow, .lgx2-all:hover .lgx2-arrow { transform: translateX(3px); }
+.lgx2-all { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font: 600 15px/1.3 "Instrument Sans", sans-serif; text-decoration: underline !important; text-underline-offset: 4px; text-decoration-color: var(--lgx2-green) !important; }
+.lgx2-industries { background: var(--lgx2-mint); border-radius: 16px; padding: 28px 28px 24px; }
+.lgx2-industry-list li + li { border-top: 1px solid rgba(0, 122, 66, .18); }
+.lgx2-industry-list a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; font: 600 17px/1.3 "Instrument Sans", sans-serif; }
+
+@media (min-width: 1024px) {
+	.lgx2-item--panel { position: static; }
+	.lgx2-panel {
+		position: absolute; left: 0; right: 0; top: 100%;
+		background: var(--lgx2-white); border-top: 1px solid var(--lgx2-line);
+		box-shadow: 0 24px 48px rgba(0, 0, 0, .16);
+	}
+	.lgx2-panel-inner {
+		box-sizing: border-box; max-width: calc(var(--lgx2-max) + 2 * var(--lgx2-gutter)); margin: 0 auto;
+		padding: 36px var(--lgx2-gutter) 44px; display: grid; grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr); gap: 48px; align-items: start;
+	}
+	/* With JS: closed until opened. Without JS: opens on hover / keyboard focus. */
+	.lgx2-js .lgx2-panel { display: none; }
+	.lgx2-js .lgx2-panel.is-open { display: block; animation: lgx2-drop 180ms ease-out; }
+	.lgx2-header:not(.lgx2-js) .lgx2-panel { display: none; }
+	.lgx2-header:not(.lgx2-js) .lgx2-item--panel:hover .lgx2-panel,
+	.lgx2-header:not(.lgx2-js) .lgx2-item--panel:focus-within .lgx2-panel { display: block; }
+	.lgx2-header:not(.lgx2-js):has(.lgx2-item--panel:hover, .lgx2-item--panel:focus-within) { background: var(--lgx2-white); color: var(--lgx2-black); }
+	.lgx2-header:not(.lgx2-js):has(.lgx2-item--panel:hover, .lgx2-item--panel:focus-within) .lgx2-logo--on-dark { display: none; }
+	.lgx2-header:not(.lgx2-js):has(.lgx2-item--panel:hover, .lgx2-item--panel:focus-within) .lgx2-logo--on-light { display: block; }
+}
+@keyframes lgx2-drop { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
+/* ---------------------------------------------------------------- compact navigation (< 1024px) */
+@media (max-width: 1023px) {
+	.lgx2-logo { width: 156px; }
+	.lgx2-header .lgx2-toggle {
+		display: inline-flex; align-items: center; gap: 10px; margin-left: auto; min-height: 44px; padding: 0 16px;
+		background: none; color: inherit; border: 1.5px solid currentColor; border-radius: 30px; cursor: pointer;
+		font: 600 16px/1 "Instrument Sans", sans-serif;
+	}
+	.lgx2-header .lgx2-toggle:hover { background: none; color: inherit; }
+	.lgx2-toggle-box { position: relative; width: 18px; height: 12px; }
+	.lgx2-toggle-box::before, .lgx2-toggle-box::after, .lgx2-toggle-box span { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: currentColor; border-radius: 2px; transition: transform 180ms ease, opacity 180ms ease; }
+	.lgx2-toggle-box::before { top: 0; } .lgx2-toggle-box span { top: 5px; } .lgx2-toggle-box::after { bottom: 0; }
+	.lgx2-toggle[aria-expanded="true"] .lgx2-toggle-box::before { transform: translateY(5px) rotate(45deg); }
+	.lgx2-toggle[aria-expanded="true"] .lgx2-toggle-box span { opacity: 0; }
+	.lgx2-toggle[aria-expanded="true"] .lgx2-toggle-box::after { transform: translateY(-5px) rotate(-45deg); }
+
+	.lgx2-nav { flex-direction: column; align-items: stretch; gap: 0; margin: 0; background: var(--lgx2-white); color: var(--lgx2-black); }
+	.lgx2-js .lgx2-nav {
+		display: none; position: fixed; left: 0; right: 0; bottom: 0; top: var(--lgx2-nav-top, var(--lgx2-bar-h));
+		overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+		padding: 8px var(--lgx2-gutter) 0; border-top: 1px solid var(--lgx2-line);
+	}
+	.lgx2-js .lgx2-nav.is-open { display: flex; }
+	/* Without JS the menu is simply shown below the bar. */
+	.lgx2-header:not(.lgx2-js) .lgx2-bar { flex-wrap: wrap; }
+	.lgx2-header.lgx2-header:not(.lgx2-js) .lgx2-toggle { display: none; }
+	.lgx2-header:not(.lgx2-js) .lgx2-nav { flex-basis: 100%; padding: 8px var(--lgx2-gutter); margin: 0 calc(-1 * var(--lgx2-gutter)); }
+	.lgx2-menu { flex-direction: column; align-items: stretch; gap: 0; }
+	.lgx2-item { border-bottom: 1px solid var(--lgx2-line); }
+	.lgx2-header .lgx2-link, .lgx2-header .lgx2-trigger { width: 100%; justify-content: space-between; min-height: 56px; padding: 0; font-size: 19px; font-weight: 600; border-radius: 0; }
+	.lgx2-header .lgx2-trigger:hover, .lgx2-header .lgx2-link:hover { text-decoration: none; }
+	.lgx2-panel-inner { padding: 4px 0 20px; display: grid; gap: 20px; }
+	.lgx2-js .lgx2-panel { display: none; }
+	.lgx2-js .lgx2-panel.is-open { display: block; }
+	.lgx2-service-list { grid-template-columns: 1fr; gap: 0; }
+	/* The Services button already says "Services": keep the list label for screen readers only. */
+	.lgx2-services > .lgx2-panel-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+	.lgx2-service { padding: 12px; margin: 0 -12px; }
+	.lgx2-industries { padding: 20px; }
+	/* Review CTA stays reachable at the bottom of the open menu. */
+	.lgx2-header .lgx2-cta { position: sticky; bottom: 0; justify-content: center; margin: 20px calc(-1 * var(--lgx2-gutter)) 0; padding: 0 var(--lgx2-gutter); min-height: 64px; border-radius: 0; box-shadow: 0 -1px 0 var(--lgx2-line); }
+	.lgx2-header.lgx2-header:not(.lgx2-js) .lgx2-cta { position: static; margin: 16px 0 8px; border-radius: 30px; }
+	html.lgx2-lock, html.lgx2-lock body { overflow: hidden; }
+}
+@media (max-width: 1023px) and (min-width: 768px) { .lgx2-service-list { grid-template-columns: 1fr 1fr; gap: 0 24px; } .lgx2-panel-inner { grid-template-columns: 1fr; } }
+@media (max-width: 420px) { .lgx2-logo { width: 140px; } .lgx2-header .lgx2-toggle { padding: 0 14px; } }
+
+/* ---------------------------------------------------------------- reveal motion
+   Content is visible by default. The script adds .lgx2-motion to <html> only when
+   IntersectionObserver exists and the visitor has not asked for reduced motion. */
+.lgx2-motion .lgx2 .lgx-reveal:not(.is-in) { opacity: 0; transform: translate3d(0, var(--lgx2-rv-y), 0); }
+/* html.lgx2-motion > body.lgx2: specific enough to beat Elementor's own `transition` on .elementor-element. */
+.lgx2-motion .lgx2 .lgx-reveal {
+	transition: opacity var(--lgx2-rv-dur) ease-out, transform var(--lgx2-rv-dur) cubic-bezier(.2, .7, .2, 1);
+	transition-delay: calc(var(--lgx2-rv-i, 0) * var(--lgx2-rv-step));
+}
+.lgx2-motion .lgx2 .lgx-reveal-2 { --lgx2-rv-i: 1; }
+.lgx2-motion .lgx2 .lgx-reveal-3 { --lgx2-rv-i: 2; }
+@media (prefers-reduced-motion: reduce) {
+	.lgx2-motion .lgx2 .lgx-reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+	.lgx2-js .lgx2-panel.is-open { animation: none; }
+}
+
+/* Lugenix Concept image frames: reserve space and keep crops sharp. */
+.lgx2 .lgx-shot img { display: block; width: 100%; height: auto; }
+
+/* ---------------------------------------------------------------- isolated test form
+   Fluent Forms' default error red (#F56C6C, ~3:1 on white) fails WCAG AA. */
+.lgx2 .ff-el-is-error .error, .lgx2 .ff-el-is-error .text-danger, .lgx2 .ff-errors-in-stack .error { color: #B42318; font-weight: 500; }
+.lgx2 .fluentform .ff-el-is-error .ff-el-form-control { border-color: #B42318 !important; }
+.lgx2 .fluentform .ff-el-is-required.asterisk-right label::after, .lgx2 .fluentform .ff-el-is-required.asterisk-left label::before { color: #B42318 !important; }
+.lgx2 .ff-message-success { border-color: var(--lgx2-green-dk); color: var(--lgx2-black); }
+.lgx2 .fluentform .ff-btn-submit { min-height: 48px; border-radius: 30px !important; padding: 0 28px; font-weight: 600; }
+.lgx2 .fluentform .ff-el-form-control:focus { border-color: var(--lgx2-green-dk); box-shadow: 0 0 0 3px rgba(0, 191, 99, .35); }

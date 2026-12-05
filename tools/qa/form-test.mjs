@@ -6,7 +6,8 @@ if (!/^http:\/\/127\.0\.0\.1:9400\//.test(url)) throw new Error('local URLs only
 const browser = await chromium.launch({ channel: 'msedge', headless: true });
 const page = await browser.newPage({ viewport: { width: 390, height: 900 } });
 const out = {};
-await page.goto(url, { waitUntil: 'load', timeout: 90000 });
+page.setDefaultTimeout(240000);
+await page.goto(url, { waitUntil: 'load', timeout: 240000 });
 const form = page.locator('form.frm-fluent-form').first();
 await form.scrollIntoViewIfNeeded();
 out.fields = await form.evaluate((f) => [...f.querySelectorAll('input:not([type=hidden]), textarea, button[type=submit]')].map((e) => ({
@@ -21,6 +22,11 @@ out.tabOrder = order;
 await form.locator('button[type=submit]').click();
 await page.waitForTimeout(800);
 out.emptyErrors = await form.locator('.error, .text-danger').allTextContents();
+// Error text colour and its WCAG contrast against the form background.
+out.errorContrast = await form.evaluate((f) => { const e = f.querySelector('.error, .text-danger'); if (!e) return null;
+  const lum = (s) => { const c = s.match(/\d+(\.\d+)?/g).slice(0, 3).map(Number).map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+  let bgEl = e; let bg = 'rgba(0, 0, 0, 0)'; while (bgEl && /rgba\(0, 0, 0, 0\)|transparent/.test(bg)) { bg = getComputedStyle(bgEl).backgroundColor; bgEl = bgEl.parentElement; }
+  const fg = getComputedStyle(e).color; const a = lum(fg), b = lum(bg); return { color: fg, background: bg, ratio: Math.round(((Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05)) * 100) / 100 }; });
 await form.screenshot({ path: `${prefix}-validation-empty.jpg`, type: 'jpeg', quality: 75 });
 // 2. Invalid email / URL.
 await form.locator('input[name="full_name"]').fill('LGX Local Test');

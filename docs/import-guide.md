@@ -136,7 +136,29 @@ Every template places the form with one **Shortcode** widget containing
   industry's needs, each linked to a real service and a published article.
   Keep exactly one H1 (the hero heading).
 
-## 7. Known environment notes
+## 7. Homepage v2 concepts (A v2, B v2, C v2)
+
+Files: `templates/option-a-v2/homepage.json`, `templates/option-b-v2/homepage.json`,
+`templates/option-c-v2/homepage.json` (index: `templates/index-v2.json`).
+Design evidence: `docs/homepage-v2-design.md`.
+
+The page bodies are native Elementor Free (containers, Heading, Text Editor,
+Image, Button, Shortcode; zero HTML widgets). These parts are **not** inside
+the JSON and must be installed separately:
+
+| Dependency | What it does | How to install |
+|---|---|---|
+| Plugin `wp-plugins/lgx-homepage-v2/` | Shared header (logo, Services panel with Industries, mobile menu, review CTA), skip link + `<main>` landmark, image reveal motion, Fluent Forms error-colour fix | Zip the folder → *Plugins → Add New → Upload* → Activate. It switches on only for pages whose content contains the CSS class `lgx-v2-page` (the hero container of each v2 template), so other pages keep their theme header. Locally it is mounted by `tools/wp/start.sh` |
+| White logo on black | Header logo on the dark hero | Media library upload of `…/2025/09/BUILDER-BOOST-DIGITAL-e1765799177265.png`, then set option `lgx2_logo_on_dark` to its attachment ID (local: `setup-v2.php`). Without it the header shows the site name as text. The dark-on-light logo is the theme's Site Logo |
+| v2 global colours / fonts | `lgx2charcoal`, `lgx2mutedd`; `lgx2h1a/b/c`, `lgx2h2`, `lgx2h2c`, `lgx2h3`, `lgx2lead`, `lgx2body`, `lgx2label`, `lgx2small` | Run `tools/wp/php/setup-v2.php` (WP-CLI `wp eval-file`) or recreate them in Site Settings; values in `docs/homepage-v2-design.md` §2 |
+| Concept screenshots | 9 JPGs in `assets/v2/` | Referenced by their GitHub raw URL on this branch; Elementor's importer downloads them on import. Offline: upload them first (local restore registers them so nothing is downloaded) |
+| Form | `[lugenix_contact_form]` in one Shortcode widget, section `#website-review` | Same as §5: map it to the production form only after its routing is confirmed |
+| Page settings | Page Layout **Elementor Full Width** | Keeps the theme footer; the plugin replaces only the header |
+
+Restore locally: `node tools/wp/restore-v2.mjs` (after `bash tools/wp/start.sh`).
+Rebuild the JSON after editing `tools/build/v2.mjs`: `node tools/build/v2.mjs`.
+
+## 8. Known environment notes
 
 - Local Playground only: CSS Print Method is set to *Internal Embedding*
   because Playground on Windows cannot re-create deleted CSS files in its

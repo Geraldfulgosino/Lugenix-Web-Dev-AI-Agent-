@@ -1,0 +1,74 @@
+[
+ {
+  "option": "a-v2",
+  "page": "homepage",
+  "file": "templates/option-a-v2/homepage.json",
+  "templateTitle": "Option A v2 – Homepage (Proof First)",
+  "target": {
+   "post_type": "page",
+   "slug": "option-a-v2",
+   "parent": null,
+   "title": "Option A v2 – Lugenix Homepage (Proof First)",
+   "page_template": "elementor_header_footer"
+  },
+  "previewPath": "/option-a-v2/",
+  "elements": 117,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 30,
+   "text-editor": 25,
+   "button": 3,
+   "image": 7,
+   "shortcode": 1
+  },
+  "bytes": 57884
+ },
+ {
+  "option": "b-v2",
+  "page": "homepage",
+  "file": "templates/option-b-v2/homepage.json",
+  "templateTitle": "Option B v2 – Homepage (Review First)",
+  "target": {
+   "post_type": "page",
+   "slug": "option-b-v2",
+   "parent": null,
+   "title": "Option B v2 – Lugenix Homepage (Review First)",
+   "page_template": "elementor_header_footer"
+  },
+  "previewPath": "/option-b-v2/",
+  "elements": 92,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 23,
+   "text-editor": 23,
+   "button": 3,
+   "image": 3,
+   "shortcode": 1
+  },
+  "bytes": 44115
+ },
+ {
+  "option": "c-v2",
+  "page": "homepage",
+  "file": "templates/option-c-v2/homepage.json",
+  "templateTitle": "Option C v2 – Homepage (Story First)",
+  "target": {
+   "post_type": "page",
+   "slug": "option-c-v2",
+   "parent": null,
+   "title": "Option C v2 – Lugenix Homepage (Story First)",
+   "page_template": "elementor_header_footer"
+  },
+  "previewPath": "/option-c-v2/",
+  "elements": 121,
+  "h1InLayout": 1,
+  "widgets": {
+   "heading": 27,
+   "text-editor": 26,
+   "button": 3,
+   "image": 7,
+   "shortcode": 1
+  },
+  "bytes": 58980
+ }
+]
