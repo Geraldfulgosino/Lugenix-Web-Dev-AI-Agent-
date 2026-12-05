@@ -55,7 +55,7 @@ references were therefore inspected live.
 | Mint (Industries panel and cards) | `#E6F8EF` | proposed (existing kit) |
 | Muted text on light / on dark | `#4A4A4A` / `#BDBDB6` | proposed |
 | Form error red | `#B42318` (6.5:1 on white) | proposed, replaces Fluent's `#F56C6C` (≈3:1) |
-| H1 | A 80/60/42, B 64/50/38, C 96/66/44 px (desktop/tablet/mobile) | proposed |
+| H1 | Desktop fluid: A `clamp(52px, 5.6vw, 80px)`, B `clamp(46px, 4.5vw, 64px)`, C `clamp(60px, 6.7vw, 96px)`; tablet 60/50/66; mobile 42/38/44 px. (Fixed 80px made A run 6 lines at 1080px; A and B heroes also stack on tablet.) | proposed |
 | H2 | 64/46/34 (C editorial 72/52/36), H3 28/24/22 | proposed |
 | Lead / body | 21/19/18 · 18/17/16 px | proposed |
 | Content width | 1280px boxed, full-width backgrounds | proposed |
@@ -92,8 +92,11 @@ small, scoped WordPress plugin rather than page content:
 - Without JavaScript: desktop panel opens on hover/keyboard focus
   (`:hover`/`:focus-within`), mobile shows the menu inline, all content is
   visible.
-- Sticky bar; anchors use `scroll-padding-top` so `#website-review` and
-  `#featured-work` land below it; the target receives focus.
+- Sticky bar; every `[id]` on a v2 page gets `scroll-margin-top` (bar +
+  admin bar + 16px) so `#website-review` and `#featured-work` land below it.
+  (Elementor 4.4.2 re-aligns anchor targets with `scrollIntoView()`, which
+  ignores the root `scroll-padding` but honours the target's
+  `scroll-margin`.) The target then receives focus.
 
 ## 4. Motion
 
@@ -114,7 +117,7 @@ mobile order stays heading → text → screenshot without special handling.
 
 | | A v2 Proof First | B v2 Review First | C v2 Story First |
 |---|---|---|---|
-| Hero | 55/45 split, 80px H1, desktop screenshot in a green offset frame with a phone crop | Compact split (tighter spacing), 64px H1, one project visual | Spacious: 96px H1 across ~88% width, copy + actions low left, large visual low right in a charcoal frame |
+| Hero | 55/45 split (stacks on tablet), H1 up to 80px, desktop screenshot in a green offset frame with a phone crop | Compact split (tighter spacing, stacks on tablet), H1 up to 64px, one project visual | Spacious: H1 up to 96px across ~88% width, copy + actions low left, large visual low right in a charcoal frame |
 | After hero | Featured Work (cream), then a three-screen walkthrough | The green review form immediately | Editorial intro, three alternating story beats |
 | Featured Work | Two equal cards | Two equal cards + how each relates to a service | One large lead card + an offset secondary card |
 | Inquiry | Hero CTA, repeat CTA band after the walkthrough, form at the end | Form directly under the hero; final CTA band points back up | CTA band after the story, form at the end |

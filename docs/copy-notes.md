@@ -69,3 +69,16 @@ The article body, title, excerpt, author, date and category are verified
 (live post schema). Proposed additions only: the "In this article" table of
 contents, the "The 28 tips" index (Option A), the related-reading lists and
 the review CTA after the article.
+
+## 5. Homepage v2 (PROPOSED, all three concepts)
+
+- H1 and supporting line are the brief's wording, unchanged.
+- Featured Work intro: "Two recent Lugenix concepts… These are Lugenix design
+  concepts, not client projects. Approved client work will replace them."
+- Cards are labelled "Lugenix Concept"; no client, metric or outcome is claimed.
+- Section headings (A "One concept, three screens", B "What we build and
+  connect" / "Ready for a second opinion on your website?", C "From First
+  Visit to First Inquiry", "Six services, one connected website", "Want to see
+  how your site handles those three moments?") are proposed copy.
+- The review section reuses the proposed Website Review wording from §1 (no
+  free offer, timing, pricing or guarantee). Needs the same business sign-off.

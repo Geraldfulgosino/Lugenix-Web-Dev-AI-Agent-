@@ -1,0 +1,508 @@
+{
+ "a": {
+  "url": "http://127.0.0.1:9400/option-a-v2/",
+  "desktopMouse": {
+   "hover": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "wp-singular page-template page-template-|Skip to content\nServices\n\nSERVICES\n\nWebs"
+   },
+   "inPanel": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "wp-singular page-template page-template-|Skip to content\nServices\n\nSERVICES\n\nWebs"
+   },
+   "wpDev": {
+    "text": "Website Design & WordPress Development",
+    "href": "https://lugenixdigitalservices.com/digital-marketing-services/website-design-wordpress-development/",
+    "visible": true
+   },
+   "leave": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "wp-singular page-template page-template-|Skip to content\nServices\nIndustries\nOur "
+   },
+   "clickOpen": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "outside": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "|WordPress Websites Built to Generate Mor"
+   },
+   "panelGeom": {
+    "panel": [
+     0,
+     1440
+    ],
+    "inner": [
+     24,
+     1392
+    ],
+    "servicesW": 821,
+    "industriesLeft": 949,
+    "serviceColumns": 2
+   },
+   "contrastClosed": 21,
+   "contrastOpen": 21,
+   "jsErrors": []
+  },
+  "desktopKeyboard": {
+   "firstTabs": [
+    "Skip to content",
+    "Lugenix Digital Services, top of page",
+    "Services",
+    "Industries"
+   ],
+   "focusRing": "solid 3px rgb(255, 255, 255)",
+   "opened": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "firstLink": "Website Design & WordPress Development",
+   "escaped": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "lgx2-trigger|Services"
+   },
+   "spaceOpen": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "panelLinks": 13,
+   "tabbedOut": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "lgx2-link|Industries"
+   }
+  },
+  "anchorsReducedMotion": {
+   "motionClass": false,
+   "cta": {
+    "hash": "#website-review",
+    "sectionTop": 100,
+    "headerBottom": 84,
+    "clearOfHeader": true,
+    "focused": "website-review",
+    "firstLabelVisible": true
+   },
+   "work": {
+    "sectionTop": 100,
+    "clearOfHeader": true,
+    "focused": "featured-work",
+    "hiddenReveals": 0,
+    "firstTitle": "Construction industry page",
+    "titleInView": true
+   }
+  },
+  "motion": {
+   "motion": true,
+   "total": 5,
+   "hidden": 5,
+   "heroHidden": 0,
+   "durations": "0.35s, 0.35s / delay 0s,0.09s",
+   "hiddenInViewAfterFastJump": 0,
+   "hiddenAfterScroll": 0
+  },
+  "mobileTouch": {
+   "menu": {
+    "expanded": "true",
+    "visible": true,
+    "position": "fixed",
+    "overflowY": "auto",
+    "ctaInView": true,
+    "locked": true
+   },
+   "services": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "scrollable": {
+    "scrollHeight": 1343,
+    "clientHeight": 775
+   },
+   "wpDevVisible": true,
+   "ctaReachableWithPanelOpen": true,
+   "escape": {
+    "expanded": "false",
+    "focused": "lgx2-toggle",
+    "locked": false
+   },
+   "shortScreen": {
+    "navScrolled": true,
+    "pageScrollUnchanged": true
+   },
+   "jsErrors": []
+  },
+  "noJs": {
+   "h1": "WordPress Websites Built to Generate More Inquiries",
+   "navLinks": 4,
+   "cta": true,
+   "hiddenReveals": 0,
+   "form": true,
+   "images": 13,
+   "panelOnFocus": true,
+   "mobileMenuLinksVisible": 5
+  }
+ },
+ "b": {
+  "url": "http://127.0.0.1:9400/option-b-v2/",
+  "desktopMouse": {
+   "hover": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "wp-singular page-template page-template-|Skip to content\nServices\n\nSERVICES\n\nWebs"
+   },
+   "inPanel": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "wp-singular page-template page-template-|Skip to content\nServices\n\nSERVICES\n\nWebs"
+   },
+   "wpDev": {
+    "text": "Website Design & WordPress Development",
+    "href": "https://lugenixdigitalservices.com/digital-marketing-services/website-design-wordpress-development/",
+    "visible": true
+   },
+   "leave": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "wp-singular page-template page-template-|Skip to content\nServices\nIndustries\nOur "
+   },
+   "clickOpen": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "outside": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "|WordPress Websites Built to Generate Mor"
+   },
+   "panelGeom": {
+    "panel": [
+     0,
+     1440
+    ],
+    "inner": [
+     24,
+     1392
+    ],
+    "servicesW": 821,
+    "industriesLeft": 949,
+    "serviceColumns": 2
+   },
+   "contrastClosed": 21,
+   "contrastOpen": 21,
+   "jsErrors": []
+  },
+  "desktopKeyboard": {
+   "firstTabs": [
+    "Skip to content",
+    "Lugenix Digital Services, top of page",
+    "Services",
+    "Industries"
+   ],
+   "focusRing": "solid 3px rgb(255, 255, 255)",
+   "opened": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "firstLink": "Website Design & WordPress Development",
+   "escaped": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "lgx2-trigger|Services"
+   },
+   "spaceOpen": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "panelLinks": 13,
+   "tabbedOut": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "lgx2-link|Industries"
+   }
+  },
+  "anchorsReducedMotion": {
+   "motionClass": false,
+   "cta": {
+    "hash": "#website-review",
+    "sectionTop": 100,
+    "headerBottom": 84,
+    "clearOfHeader": true,
+    "focused": "website-review",
+    "firstLabelVisible": true
+   },
+   "work": {
+    "sectionTop": 100,
+    "clearOfHeader": true,
+    "focused": "featured-work",
+    "hiddenReveals": 0,
+    "firstTitle": "Construction industry page",
+    "titleInView": true
+   }
+  },
+  "motion": {
+   "motion": true,
+   "total": 2,
+   "hidden": 2,
+   "heroHidden": 0,
+   "durations": "0.3s, 0.3s / delay 0s,0.07s",
+   "hiddenInViewAfterFastJump": 0,
+   "hiddenAfterScroll": 0
+  },
+  "mobileTouch": {
+   "menu": {
+    "expanded": "true",
+    "visible": true,
+    "position": "fixed",
+    "overflowY": "auto",
+    "ctaInView": true,
+    "locked": true
+   },
+   "services": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "scrollable": {
+    "scrollHeight": 1343,
+    "clientHeight": 775
+   },
+   "wpDevVisible": true,
+   "ctaReachableWithPanelOpen": true,
+   "escape": {
+    "expanded": "false",
+    "focused": "lgx2-toggle",
+    "locked": false
+   },
+   "shortScreen": {
+    "navScrolled": true,
+    "pageScrollUnchanged": true
+   },
+   "jsErrors": []
+  },
+  "noJs": {
+   "h1": "WordPress Websites Built to Generate More Inquiries",
+   "navLinks": 4,
+   "cta": true,
+   "hiddenReveals": 0,
+   "form": true,
+   "images": 9,
+   "panelOnFocus": true,
+   "mobileMenuLinksVisible": 5
+  }
+ },
+ "c": {
+  "url": "http://127.0.0.1:9400/option-c-v2/",
+  "desktopMouse": {
+   "hover": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "wp-singular page-template page-template-|Skip to content\nServices\n\nSERVICES\n\nWebs"
+   },
+   "inPanel": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "wp-singular page-template page-template-|Skip to content\nServices\n\nSERVICES\n\nWebs"
+   },
+   "wpDev": {
+    "text": "Website Design & WordPress Development",
+    "href": "https://lugenixdigitalservices.com/digital-marketing-services/website-design-wordpress-development/",
+    "visible": true
+   },
+   "leave": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "wp-singular page-template page-template-|Skip to content\nServices\nIndustries\nOur "
+   },
+   "clickOpen": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "outside": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "|WordPress Websites Built to Generate Mor"
+   },
+   "panelGeom": {
+    "panel": [
+     0,
+     1440
+    ],
+    "inner": [
+     24,
+     1392
+    ],
+    "servicesW": 821,
+    "industriesLeft": 949,
+    "serviceColumns": 2
+   },
+   "contrastClosed": 21,
+   "contrastOpen": 21,
+   "jsErrors": []
+  },
+  "desktopKeyboard": {
+   "firstTabs": [
+    "Skip to content",
+    "Lugenix Digital Services, top of page",
+    "Services",
+    "Industries"
+   ],
+   "focusRing": "solid 3px rgb(255, 255, 255)",
+   "opened": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "firstLink": "Website Design & WordPress Development",
+   "escaped": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "lgx2-trigger|Services"
+   },
+   "spaceOpen": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "panelLinks": 13,
+   "tabbedOut": {
+    "expanded": "false",
+    "panelVisible": false,
+    "headerOpen": false,
+    "active": "lgx2-link|Industries"
+   }
+  },
+  "anchorsReducedMotion": {
+   "motionClass": false,
+   "cta": {
+    "hash": "#website-review",
+    "sectionTop": 100,
+    "headerBottom": 84,
+    "clearOfHeader": true,
+    "focused": "website-review",
+    "firstLabelVisible": true
+   },
+   "work": {
+    "sectionTop": 100,
+    "clearOfHeader": true,
+    "focused": "featured-work",
+    "hiddenReveals": 0,
+    "firstTitle": "Construction industry page",
+    "titleInView": false
+   }
+  },
+  "motion": {
+   "motion": true,
+   "total": 6,
+   "hidden": 6,
+   "heroHidden": 0,
+   "durations": "0.46s, 0.46s / delay 0s,0.12s",
+   "hiddenInViewAfterFastJump": 0,
+   "hiddenAfterScroll": 0
+  },
+  "mobileTouch": {
+   "menu": {
+    "expanded": "true",
+    "visible": true,
+    "position": "fixed",
+    "overflowY": "auto",
+    "ctaInView": true,
+    "locked": true
+   },
+   "services": {
+    "expanded": "true",
+    "panelVisible": true,
+    "headerOpen": true,
+    "active": "lgx2-trigger|Services"
+   },
+   "scrollable": {
+    "scrollHeight": 1343,
+    "clientHeight": 775
+   },
+   "wpDevVisible": true,
+   "ctaReachableWithPanelOpen": true,
+   "escape": {
+    "expanded": "false",
+    "focused": "lgx2-toggle",
+    "locked": false
+   },
+   "shortScreen": {
+    "navScrolled": true,
+    "pageScrollUnchanged": true
+   },
+   "jsErrors": []
+  },
+  "noJs": {
+   "h1": "WordPress Websites Built to Generate More Inquiries",
+   "navLinks": 4,
+   "cta": true,
+   "hiddenReveals": 0,
+   "form": true,
+   "images": 13,
+   "panelOnFocus": true,
+   "mobileMenuLinksVisible": 5
+  }
+ },
+ "originals": {
+  "a": {
+   "status": 200,
+   "h1": 1,
+   "themeHeader": true,
+   "v2Header": false,
+   "v2Css": false
+  },
+  "b": {
+   "status": 200,
+   "h1": 1,
+   "themeHeader": true,
+   "v2Header": false,
+   "v2Css": false
+  },
+  "c": {
+   "status": 200,
+   "h1": 1,
+   "themeHeader": true,
+   "v2Header": false,
+   "v2Css": false
+  }
+ }
+}

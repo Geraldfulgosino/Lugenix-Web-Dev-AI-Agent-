@@ -124,3 +124,54 @@ Each local page takes roughly 10–30 s on this machine: Playground runs PHP as
 WebAssembly and bootstraps Elementor on every request (static files are served
 in ~20 ms; database queries ~3 ms). QA timeouts are set to 240 s. This is not a
 property of the templates.
+
+## 7. Homepage v2 concepts (2026-12-05)
+
+Pages: A v2 #280 `/option-a-v2/`, B v2 #284 `/option-b-v2/`, C v2 #288
+`/option-c-v2/`. Evidence: `docs/qa/v2-responsive-report.json`,
+`docs/qa/v2-behaviour-report.json`, `docs/qa/v2-editor-verify.jsonl`,
+`previews/option-{a,b,c}-v2/`, `previews/form-v2/`.
+
+### Automated results
+
+| Check | A v2 | B v2 | C v2 |
+|---|---|---|---|
+| UI export → compare with repo JSON → re-import (scratch #324/#328/#334) | 0 differences, 117 elements, media 7/7 | 0 differences, 92 elements, media 3/3 | 0 differences, 121 elements, media 7/7 |
+| Editor (preview + re-import): unknown / Pro / HTML widgets / not rendered | 0 / 0 / 0 / 0 | 0 / 0 / 0 / 0 | 0 / 0 / 0 / 0 |
+| 1440 / 1080 / 768 / 390 / 375: HTTP 200, one H1, no horizontal overflow, no wrapped controls, no broken images, no JS errors, no hidden reveal content after scrolling | ✅ all widths | ✅ all widths | ✅ all widths |
+| H1 lines (1440 / 1080 / 768 / 390 / 375) | 4 / 4 / 3 / 4 / 4 | 3 / 3 / 2 / 4 / 4 | 3 / 3 / 3 / 4 / 4 |
+| Mouse: hover opens Services, panel stays open while moving into it, closes on leave, click toggles, outside click closes; WordPress Development link visible | ✅ | ✅ | ✅ |
+| Keyboard: Tab order skip link → logo → Services; Enter/Space open (`aria-expanded=true`); Escape closes and returns focus; tabbing out closes; 3px focus ring | ✅ | ✅ | ✅ |
+| Touch (390): one Menu toggle, Services expands, WordPress Development visible, CTA pinned and reachable, menu scrolls on its own (page scroll unchanged), Escape closes → focus on toggle | ✅ | ✅ | ✅ |
+| Hero CTA → `#website-review`: section top 100px vs header bottom 84px, focus on section, first form label visible (normal and reduced motion) | ✅ | ✅ | ✅ |
+| View Our Work, reduced motion: lands below header, focus on `#featured-work`, 0 hidden reveals | ✅ | ✅ | ✅ (first card title below the fold: C's intro is taller) |
+| Motion: reveals only below the fold, durations/stagger A 350ms/90ms, B 300ms/70ms, C 460ms/120ms; 0 hidden after a fast jump or scroll; reduced motion → no motion class | ✅ | ✅ | ✅ |
+| JavaScript off: H1, nav links, CTA, form and all images visible; Services opens on focus; mobile menu shown inline | ✅ | ✅ | ✅ |
+| Original A/B/C homepages: 200, one H1, theme header, no v2 header or CSS | ✅ | ✅ | ✅ |
+
+Form (B v2, local Fluent Form #3, nothing routed anywhere): labels and tab
+order correct; 3 required messages; error text, asterisks and borders
+`#B42318` (6.57:1 on white; Fluent's default `#F56C6C` was ≈3:1); invalid
+email and URL blocked by the browser; submit 200 with the confirmation
+message. Screenshots: `previews/form-v2/`.
+
+### Visual review (by eye, side by side at 1440 and 390)
+
+- The three concepts read differently: A leads with evidence (Featured Work
+  immediately after the hero, then the walkthrough), B puts the green form
+  directly after a compact hero, C slows down with an editorial intro and
+  three story beats before any work is shown.
+- Shared header, buttons, green review section and theme footer look
+  identical across the three; the open header turns white with the full-colour
+  logo.
+- Mobile heroes: H1 4 lines, both buttons visible in the first screen on all
+  three; A shows the start of its framed screenshot.
+- Concept screenshots are small inside cards (they are page captures), so
+  their text is not readable at card size. Acceptable for a concept; real
+  project photography or larger crops would be better.
+- Fixed during review: A's H1 ran 6 lines at 1080 (fluid desktop H1 sizes
+  now), A/B heroes stack on tablet, A's phone screens reduced to 240px, the
+  mobile Services label was duplicated, mobile Escape only closed the inner
+  panel, hero CTA landed under the sticky header (Elementor re-aligns with
+  `scrollIntoView`, fixed with `scroll-margin-top`), click-right-after-hover
+  closed the panel, form error colours.

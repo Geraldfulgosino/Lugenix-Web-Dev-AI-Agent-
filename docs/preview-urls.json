@@ -37,7 +37,7 @@
  {
   "option": "a-v2",
   "page": "homepage",
-  "template_id": 303,
+  "template_id": 336,
   "post_id": 280,
   "url": "http://127.0.0.1:9400/option-a-v2/",
   "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=280&action=elementor",
@@ -81,7 +81,7 @@
  {
   "option": "b-v2",
   "page": "homepage",
-  "template_id": 307,
+  "template_id": 340,
   "post_id": 284,
   "url": "http://127.0.0.1:9400/option-b-v2/",
   "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=284&action=elementor",
@@ -125,7 +125,7 @@
  {
   "option": "c-v2",
   "page": "homepage",
-  "template_id": 311,
+  "template_id": 344,
   "post_id": 288,
   "url": "http://127.0.0.1:9400/option-c-v2/",
   "edit": "http://127.0.0.1:9400/wp-admin/post.php?post=288&action=elementor",

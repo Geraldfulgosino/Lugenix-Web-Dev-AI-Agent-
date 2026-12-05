@@ -36,7 +36,9 @@ Last updated: 2026-12-04. Every claim below names the evidence behind it.
 | 4 | Option A + builders | 9f8a904 | ✅ `git ls-remote` |
 | 5 | Option B | 7f970cd | ✅ `git ls-remote` |
 | 6 | Option C | c20cf3a | ✅ `git ls-remote` |
-| 7 | QA report + evidence, form evidence, import guide, copy notes, QA tooling | this commit (see `git log`) | verified after push |
+| 7 | QA report + evidence, form evidence, import guide, copy notes, QA tooling | 7e27027 | ✅ `git ls-remote` |
+| 8 | Homepage v2: design evidence, shared header plugin, three concept templates | 6ac8088 | ✅ `git ls-remote` |
+| 9 | Homepage v2: QA fixes, verification evidence, screenshots, docs | this commit (see `git log`) | verified after push |
 
 ## Layout matrix
 
@@ -57,6 +59,17 @@ States: planned → built locally → export created → import verified · bloc
 | C | Construction | **import verified** (preview #83; UI export re-imported as #260) | /option-c/construction/ | templates/option-c/industry.json | ✅ editor, round trip, 5 widths |
 | C | Blog post (Post) | **import verified** (preview #87; UI export re-imported as #264) | /option-c-idx-websites-and-seo-what-real-estate-agents-need-to-know/ | templates/option-c/blog-post.json | ✅ editor, round trip, 5 widths |
 
+### Homepage v2 concepts
+
+| Concept | State | Local preview | JSON | QA |
+|---|---|---|---|---|
+| A v2 Proof First | **import verified** (preview #280; UI export re-imported as #324) | /option-a-v2/ | templates/option-a-v2/homepage.json | ✅ editor, round trip, 5 widths, header/motion/no-JS |
+| B v2 Review First | **import verified** (preview #284; UI export re-imported as #328) | /option-b-v2/ | templates/option-b-v2/homepage.json | ✅ editor, round trip, 5 widths, header/motion/no-JS, form |
+| C v2 Story First | **import verified** (preview #288; UI export re-imported as #334) | /option-c-v2/ | templates/option-c-v2/homepage.json | ✅ editor, round trip, 5 widths, header/motion/no-JS |
+
+v2 depends on the plugin `wp-plugins/lgx-homepage-v2` (header, motion, form
+contrast) and `tools/wp/restore-v2.mjs`; see `docs/import-guide.md` §7.
+
 Details and evidence: `docs/qa-report.md`, `docs/qa/*.json*`, `previews/`.
 
 ### Pending (needs the project owner)
@@ -64,6 +77,7 @@ Details and evidence: `docs/qa-report.md`, `docs/qa/*.json*`, `previews/`.
 - Real, client-approved projects to replace the DESIGN PLACEHOLDER cards.
 - Production form: confirm which shortcode places Fluent Form 7 and its notification/CRM routing.
 - Image redistribution permission for the public repo (Pexels stock assumed; see `assets/manifest.csv`).
+- Homepage v2: choice of concept, sign-off on proposed section copy, real project imagery to replace the "Lugenix Concept" screenshots.
 - Choice of option to take forward; nothing is deployed and nothing is merged.
 
 ## Note on the GitHub default branch

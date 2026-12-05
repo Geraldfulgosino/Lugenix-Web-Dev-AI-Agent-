@@ -56,14 +56,19 @@ $typo = function ( $id, $title, $d, $t, $m, $weight, $lh, $ls = null, $tt = '' )
 	if ( $tt ) { $r['typography_text_transform'] = $tt; }
 	return $r;
 };
+// Desktop H1 sizes scale between the tablet breakpoint (1025px) and 1440px.
+$fluid = function ( $t, $clamp ) {
+	$t['typography_font_size'] = array( 'unit' => 'custom', 'size' => $clamp, 'sizes' => array() );
+	return $t;
+};
 $colors = array(
 	array( '_id' => 'lgx2charcoal', 'title' => 'v2 Charcoal (verified #2C2B2B, live services band)', 'color' => '#2C2B2B' ),
 	array( '_id' => 'lgx2mutedd', 'title' => 'v2 Muted on Dark (PROPOSED)', 'color' => '#BDBDB6' ),
 );
 $fonts = array(
-	$typo( 'lgx2h1a', 'v2 A · H1 (PROPOSED)', 80, 60, 42, 600, 1.02, -1.5 ),
-	$typo( 'lgx2h1b', 'v2 B · H1 compact (PROPOSED)', 64, 50, 38, 600, 1.05, -1 ),
-	$typo( 'lgx2h1c', 'v2 C · H1 editorial (PROPOSED)', 96, 66, 44, 500, 1.0, -2 ),
+	$fluid( $typo( 'lgx2h1a', 'v2 A · H1 (PROPOSED)', 80, 60, 42, 600, 1.02, -1.5 ), 'clamp(52px, 5.6vw, 80px)' ),
+	$fluid( $typo( 'lgx2h1b', 'v2 B · H1 compact (PROPOSED)', 64, 50, 38, 600, 1.05, -1 ), 'clamp(46px, 4.5vw, 64px)' ),
+	$fluid( $typo( 'lgx2h1c', 'v2 C · H1 editorial (PROPOSED)', 96, 66, 44, 500, 1.0, -2 ), 'clamp(60px, 6.7vw, 96px)' ),
 	$typo( 'lgx2h2', 'v2 · H2 (PROPOSED)', 64, 46, 34, 600, 1.05, -1 ),
 	$typo( 'lgx2h2c', 'v2 C · H2 editorial (PROPOSED)', 72, 52, 36, 500, 1.02, -1.5 ),
 	$typo( 'lgx2h3', 'v2 · H3 (PROPOSED)', 28, 24, 22, 600, 1.2, -0.25 ),

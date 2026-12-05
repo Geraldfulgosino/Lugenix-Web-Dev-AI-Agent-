@@ -106,7 +106,7 @@ function hero(variant) {
   if (variant === 'a') {
     // 55/45 split: text left; desktop screenshot in a green offset frame with a phone crop.
     return section({ bg: 'secondary', pad: 'xl', cls: 'lgx-v2-page lgx-v2-a', title: 'Hero', id: 'top' }, [
-      row({ align: 'center', gap: 64, gapM: 48 }, [
+      row({ align: 'center', gap: 64, gapM: 48, dirT: 'column' }, [
         col({ width: 55, widthT: 100, gap: 28 }, [
           heading(COPY.h1, { level: 'h1', t: 'lgx2h1a', c: 'lgxwhite' }),
           p(COPY.lead, { t: 'lgx2lead', c: 'lgx2mutedd' }),
@@ -124,7 +124,7 @@ function hero(variant) {
   if (variant === 'b') {
     // Compact split: offer and actions together, one clean project visual.
     return section({ bg: 'secondary', pad: 'md', cls: 'lgx-v2-page lgx-v2-b', title: 'Hero', id: 'top' }, [
-      row({ align: 'center', gap: 56, gapM: 36 }, [
+      row({ align: 'center', gap: 56, gapM: 36, dirT: 'column' }, [
         col({ width: 58, widthT: 100, gap: 24 }, [
           heading(COPY.h1, { level: 'h1', t: 'lgx2h1b', c: 'lgxwhite' }),
           p(COPY.lead, { t: 'lgx2lead', c: 'lgx2mutedd' }),
